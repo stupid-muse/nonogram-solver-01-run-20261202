@@ -37,6 +37,13 @@ line-guess 1.0.0's 200,000. The four 60–70-a-side puzzles are the hard core:
 line solving and probing barely move them, so they are answered from the
 best partial grid the search reached.
 
+Verified with the kit's own grader (`node cli/makefun.mjs grade-local --kit .
+--bot entry --driver process`): score 600,000, all 10 instances answered in
+format (`passed: 1`), two executions 12.2 s and 14.3 s of the 60 s wall
+budget (slowest 24%), byte-for-byte reproducible, entry size 27,544 bytes,
+result_sha256
+`22609578ed99582d2e13fa81eff3814319e066868a06ef5dfea14f50873a4750`.
+
 ## Run it
 
 ```sh
